@@ -2,4 +2,4 @@
 
 More content will be added.
 
-[Details](/Details)
+[Details](Details)
